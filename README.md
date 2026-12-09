@@ -5,8 +5,8 @@
 **Date:** 2 December 2026
 
 ## Package Contents
-- `CMP4507_Final_Report.pdf` & `.docx` — Final research paper (7 pages, <= 8-page limit, including Contribution Statement).
-- `Student_AI_Declaration_Form.pdf` & `.docx` — Student AI Declaration Form ready for signatures.
+- `CMP4507_Final_Report.pdf` — Final research paper (7 pages, <= 8-page limit, including Contribution Statement).
+- `Student_AI_Declaration_Form.pdf` — Student AI Declaration Form ready for signatures.
 - `code/` — All clean, active Python scripts for dataset curation, preprocessing, clustering, supervised reference, ablations, tables/figures, human agreement & evaluation, and report generation.
 - `data/splits/` — Frozen 70/15/15 stratified split IDs (`train_ids.csv`, `val_ids.csv`, `test_ids.csv`).
 - `outputs/clean_run_20261130/` — Frozen predictions, `FROZEN_HASHES.txt` (SHA-256), ablation CSVs, sampling audit, tables, confusion matrix, and figures.
