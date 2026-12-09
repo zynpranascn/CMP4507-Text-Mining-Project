@@ -1,0 +1,6 @@
+Model_Key,Model_Name,Test_Seed13,Test_Seed42,Test_Seed2026,Test_Mean_Macro_F1,Test_Std_Macro_F1,Test_Macro_F1_Mean_Std,Val_Mean_Macro_F1,Val_Std_Macro_F1,Val_Macro_F1_Mean_Std
+kmeans_k3,TF-IDF + K-Means (K=3),0.5734,0.5102,0.5738,0.5525,0.0366,0.5525 ± 0.0366,0.5447,0.0325,0.5447 ± 0.0325
+kmeans_k15,TF-IDF + K-Means (K=15),0.6734,0.6867,0.6634,0.6745,0.0117,0.6745 ± 0.0117,0.6664,0.0144,0.6664 ± 0.0144
+lda_k15,BoW + LDA (K=15),0.6592,0.6477,0.6743,0.6604,0.0133,0.6604 ± 0.0133,0.6503,0.0042,0.6503 ± 0.0042
+bertopic_unsup,SBERT+SVD+KMeans,0.6432,0.6567,0.6427,0.6476,0.0079,0.6476 ± 0.0079,0.6401,0.0127,0.6401 ± 0.0127
+bertopic_guided,Seed-guided SBERT+KMeans,0.7273,0.7264,0.7272,0.727,0.0005,0.7270 ± 0.0005,0.7202,0.0003,0.7202 ± 0.0003

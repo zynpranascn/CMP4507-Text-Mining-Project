@@ -1,0 +1,5 @@
+label_source,Correct,Wrong,All,Error_Rate_Pct
+multi_rule,118,101,219,46.12
+single_rule,3492,1096,4588,23.89
+star_only,318,275,593,46.37
+All,3928,1472,5400,27.26

@@ -1,0 +1,24 @@
+CMP4507 TEXT MINING - KOR INSAN ETIKETLEMESI KILAVUZU
+======================================================
+
+1. DOSYA DAGILIMI
+Kendi aranizda A, B, C, D harflerini paylasin:
+- Etiketleyici A: pilot_A.xlsx (20 yorum) + annotator_A.xlsx (100 yorum)
+- Etiketleyici B: pilot_B.xlsx (20 yorum) + annotator_B.xlsx (100 yorum)
+- Etiketleyici C: pilot_C.xlsx (20 yorum) + annotator_C.xlsx (100 yorum)
+- Etiketleyici D: pilot_D.xlsx (20 yorum) + annotator_D.xlsx (100 yorum)
+
+2. UYGULAMA SIRASI
+- Adim 1 (Pilot - 10 dk): Once herkes kendi pilot_*.xlsx dosyasindaki 20 yorumu tek basina doldursun. Bitince grupta 5 dk karsilastirip farkli dusundugunuz 2-3 ornekte ortak cizgiye gelin.
+- Adim 2 (Ana Etiketleme - ~35 dk): Herkes kendi annotator_*.xlsx dosyasindaki 100 yorumu kimseye sormadan bagimsiz doldurup kaydetsin ve Bersun'a geri gondersin.
+
+3. EXCEL SUTUNLARI (item_id ve text sutunlarina DOKUNMAYIN)
+- primary_label (ZORUNLU): Acilir listeden en baskin niyeti secin:
+    * Bug_Report        : Teknik hata, cokme (crash), donma (freeze), acilmama, giris/SMS hatasi, ses/video takilmasi, bildirim gelmeme, guncelleme sonrasi bozulma.
+    * Feature_Request   : Yeni ozellik/buton/ayar/dark mode/ozellestirme istegi veya kaldirilan eski ozelligi geri isteme (bring back).
+    * General_Complaint : Teknik hata olmayan sikayetler: cok reklam (ads), pahali abonelik (subscription/paywall), kotu musteri hizmetleri, haksiz hesap banlama, surucu/iptal/ucret sikayeti.
+    * Out_of_scope      : Hata, ozellik talebi veya sikayet ICERMEYEN yorumlar (orn. salt ovgu: "Great driver, very friendly", "Love this app", anlamsiz/konu disi metin).
+- multi_intent (ZORUNLU): Yorumda ayni anda 2 farkli kategori varsa "Evet", tek konu varsa "Hayir".
+- secondary_label: multi_intent = "Hayir" ise BOS birakin. "Evet" ise ikincil kategoriyi secin (primary_label ile ayni olmasin).
+- unsure (ZORUNLU): Tereddutte kaldiysaniz "Evet", eminseniz "Hayir".
+- note (ISTEGE BAGLI): Kisa aciklama (orn. "ironi", "sadece ovgu") veya bos birakin.

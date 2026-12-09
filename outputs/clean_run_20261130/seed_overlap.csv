@@ -1,0 +1,10 @@
+seed_index,intended_class,rule_assigned_class,label_source,pattern_matches,bug_regex_hits,feature_regex_hits,complaint_regex_hits,seed_sentence
+Bug_Report_1,Bug_Report,Bug_Report,single_rule,2,crashing; freezing,,,The app keeps crashing freezing and closing immediately after the latest update.
+Bug_Report_2,Bug_Report,Bug_Report,single_rule,5,bug; error; glitch; won't load; won't open,,,Technical bug error glitch screen goes black won't load won't open connection failed.
+Bug_Report_3,Bug_Report,Bug_Report,single_rule,3,error; not working; lagging,,,Login error cannot sign in verification code not working audio video playback stops lagging.
+Feature_Request_1,Feature_Request,Feature_Request,single_rule,1,,Please add,,Please add a new feature option button or setting in the next update.
+Feature_Request_2,Feature_Request,Feature_Request,single_rule,4,,dark mode; sleep timer; customization; bring back,,I wish the app had dark mode sleep timer customization or bring back the old feature.
+Feature_Request_3,Feature_Request,Feature_Request,single_rule,4,,Feature request; suggestion; would be great if; customize,,Feature request suggestion it would be great if you could allow users to customize this.
+General_Complaint_1,General_Complaint,General_Complaint,single_rule,2,,,unskippable ads; greedy,Way too many unskippable ads advertisements popping up every minute annoying greedy.
+General_Complaint_2,General_Complaint,General_Complaint,single_rule,6,,,Subscription; expensive; overpriced; paywall; money grab; free version,Subscription price is too expensive overpriced paywall money grab free version is useless.
+General_Complaint_3,General_Complaint,General_Complaint,single_rule,3,,,customer support; banned my; worst update,Terrible customer support service banned my account worst update ruined the user experience.

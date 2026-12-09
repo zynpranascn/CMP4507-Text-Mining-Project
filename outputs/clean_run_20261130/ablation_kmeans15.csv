@@ -1,0 +1,5 @@
+Label_Rule,Cluster_Mapping_Rule,Seed13_Macro_F1,Seed42_Macro_F1,Seed2026_Macro_F1,Mean_Macro_F1,Std_Macro_F1,Macro_F1_Mean_Std
+Old_Regex (custom\w*),star_only_included,0.6436,0.6539,0.6308,0.6428,0.0116,0.6428 ± 0.0116
+Old_Regex (custom\w*),star_only_excluded,0.6436,0.6539,0.6308,0.6428,0.0116,0.6428 ± 0.0116
+New_Regex (customization|customize|customizable),star_only_included,0.6734,0.6919,0.6634,0.6762,0.0145,0.6762 ± 0.0145
+New_Regex (customization|customize|customizable),star_only_excluded,0.6734,0.6867,0.6634,0.6745,0.0117,0.6745 ± 0.0117

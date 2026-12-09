@@ -1,0 +1,2 @@
+Model_Key,Model_Name,Test_Seed13,Test_Seed42,Test_Seed2026,Test_Mean_Macro_F1,Test_Std_Macro_F1,Test_Macro_F1_Mean_Std,Val_Macro_F1_Mean_Std
+supervised_lr_reference,Supervised Logistic Regression Reference (TF-IDF + Semantic Features),0.9284,0.9288,0.9286,0.9286,0.0002,0.9286 ± 0.0002,0.9290 ± 0.0003

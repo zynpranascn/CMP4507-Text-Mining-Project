@@ -1,0 +1,29 @@
+{
+  "changed_test_records_count_on_frozen_test_5400": 375,
+  "transition_matrix_old_to_new_on_frozen_test_5400": {
+    "Bug_Report": {
+      "Bug_Report": 1701,
+      "Feature_Request": 25,
+      "General_Complaint": 0
+    },
+    "Feature_Request": {
+      "Bug_Report": 0,
+      "Feature_Request": 1814,
+      "General_Complaint": 0
+    },
+    "General_Complaint": {
+      "Bug_Report": 0,
+      "Feature_Request": 350,
+      "General_Complaint": 1510
+    }
+  },
+  "multi_rule_decomposition": {
+    "old_test_set_5399_with_old_regex": 459,
+    "old_test_set_5399_with_new_regex": 189,
+    "drop_on_old_test_solely_from_regex_fix": 270,
+    "new_frozen_test_5400_with_old_regex": 576,
+    "new_frozen_test_5400_with_new_regex": 219,
+    "drop_on_new_test_solely_from_regex_fix": 357,
+    "total_drop_459_to_219": 240
+  }
+}

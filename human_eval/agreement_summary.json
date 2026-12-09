@@ -1,0 +1,44 @@
+{
+  "total_items_evaluated": 200,
+  "overall_percent_agreement": 0.95,
+  "overall_krippendorff_alpha_nominal": 0.9257,
+  "total_disagreements": 10,
+  "per_pair_agreement": [
+    {
+      "pair": "AB",
+      "n_items": 34,
+      "percent_agreement": 0.9118,
+      "cohens_kappa": 0.8734
+    },
+    {
+      "pair": "AC",
+      "n_items": 33,
+      "percent_agreement": 0.9091,
+      "cohens_kappa": 0.8678
+    },
+    {
+      "pair": "AD",
+      "n_items": 33,
+      "percent_agreement": 1.0,
+      "cohens_kappa": 1.0
+    },
+    {
+      "pair": "BC",
+      "n_items": 33,
+      "percent_agreement": 0.9394,
+      "cohens_kappa": 0.9035
+    },
+    {
+      "pair": "BD",
+      "n_items": 33,
+      "percent_agreement": 0.9697,
+      "cohens_kappa": 0.952
+    },
+    {
+      "pair": "CD",
+      "n_items": 34,
+      "percent_agreement": 0.9706,
+      "cohens_kappa": 0.9557
+    }
+  ]
+}

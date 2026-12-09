@@ -1,0 +1,7 @@
+# FROZEN PREDICTION FILE SHA-256 HASHES
+# Timestamp: 2026-11-30 19:56:00 +03:00
+
+93627e0a2f9b0b90bf3507b6144e9d3340f7098d432b00ed83a5035e9f283227  outputs/clean_run_20261130/predictions.csv  (2728430 bytes)
+fc67e14c55b1860e93bef5955d5737af8ccba1aca787b98d1e5a4785cc8512e4  outputs/clean_run_20261130/val_predictions.csv  (2726976 bytes)
+1763687ab4ff3c9377b4c6a760af22bb331b37940a8ef63ce193f79126f6aeda  outputs/clean_run_20261130/lr_reference_predictions.csv  (1754512 bytes)
+ac4ae0d97ff445c3b0f3d9625e185b874ff88a9a2e350190e545012748fde0f1  human_eval/_KEY_DO_NOT_OPEN.csv  (73995 bytes)

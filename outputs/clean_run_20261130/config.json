@@ -1,0 +1,98 @@
+{
+  "run_id": "clean_run_20261130",
+  "timestamp": "2026-11-30T19:43:27.317895",
+  "data_version": "multi_app_reviews_36k_clean_v2 (36,000 unique norm_text reviews across 9 apps)",
+  "split_files": {
+    "train_ids": "data/splits/train_ids.csv (25,200 rows, 70%)",
+    "val_ids": "data/splits/val_ids.csv (5,400 rows, 15%)",
+    "test_ids": "data/splits/test_ids.csv (5,400 rows, 15%)"
+  },
+  "seeds": [
+    13,
+    42,
+    2026
+  ],
+  "cluster_to_category_mapping_rule": "Majority label strictly on TRAIN split rows with label_source != 'star_only' (Hungarian 1-to-1 on non-star_only train rows for K=3).",
+  "hyperparameters": {
+    "tfidf": {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 5,
+      "max_df": 0.85,
+      "sublinear_tf": true
+    },
+    "bow": {
+      "max_features": 5000,
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 5,
+      "max_df": 0.85
+    },
+    "kmeans_k3": {
+      "n_clusters": 3,
+      "n_init": 10,
+      "max_iter": 300
+    },
+    "kmeans_k15": {
+      "n_clusters": 15,
+      "n_init": 10,
+      "max_iter": 300
+    },
+    "lda_k15": {
+      "n_components": 15,
+      "max_iter": 20,
+      "learning_method": "online",
+      "batch_size": 2048
+    },
+    "bertopic_unsup": {
+      "sbert_model": "all-MiniLM-L6-v2",
+      "max_seq_length": 64,
+      "svd_components": 10,
+      "uses_seeds": false,
+      "n_clusters": 15
+    },
+    "bertopic_guided": {
+      "sbert_model": "all-MiniLM-L6-v2",
+      "max_seq_length": 64,
+      "svd_components": 10,
+      "uses_seeds": true,
+      "seed_weight": 2.2,
+      "n_clusters": 15
+    }
+  },
+  "hdbscan_and_outlier_handling": {
+    "bertopic_unsup_hdbscan_initial_clusters": 17,
+    "bertopic_unsup_hdbscan_outlier_rate": 0.9248,
+    "bertopic_guided_hdbscan_initial_clusters": 10,
+    "bertopic_guided_hdbscan_outlier_rate": 0.9403,
+    "outlier_handling_rule": "Identical across all BERTopic variants: all points (including HDBSCAN -1 outliers) are consolidated/assigned to the nearest of K=15 semantic topic centroids fit on the training manifold, leaving 0 unassigned (-1) documents."
+  },
+  "discovered_cluster_counts_per_seed": {
+    "seed_13": {
+      "kmeans_k3": 3,
+      "kmeans_k15": 15,
+      "lda_k15": 15,
+      "bertopic_unsup": 15,
+      "bertopic_guided": 15
+    },
+    "seed_42": {
+      "kmeans_k3": 3,
+      "kmeans_k15": 15,
+      "lda_k15": 15,
+      "bertopic_unsup": 15,
+      "bertopic_guided": 15
+    },
+    "seed_2026": {
+      "kmeans_k3": 3,
+      "kmeans_k15": 15,
+      "lda_k15": 15,
+      "bertopic_unsup": 15,
+      "bertopic_guided": 15
+    }
+  }
+}
